@@ -122,6 +122,10 @@ A fresh-clone build has not yet been independently verified.
 - Expand the available melody library.
 - Conduct additional hardware testing.
 
-## Acknowledgments
+## Contributors
 
-Developed collaboratively as a final project for ECE 266 at the University of Illinois Chicago, building upon course-provided starter code and utility libraries.
+- Jake Mathew
+- Nakshatra Bhatt
+
+Developed collaboratively as an ECE 266 final project
+at the University of Illinois Chicago.
