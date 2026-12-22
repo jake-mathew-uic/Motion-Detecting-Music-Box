@@ -1,9 +1,9 @@
 
 # Motion-Detecting Music Box
 
-An embedded systems project developed using C and ARM Assembly on the Texas Instruments Tiva C LaunchPad (TM4C123GH6PM). The system detects motion to trigger music playback, supports multiple melodies, and allows users to adjust buzzer volume using a rotary angle sensor.
+An embedded systems project developed using C and ARM Assembly on the Texas Instruments Tiva C LaunchPad (TM4C123GH6PM). The system detects motion to trigger music playback, supports multiple songs (combinations of sounds produced by the buzzer), and allows users to adjust buzzer volume using a rotary angle sensor.
 
-**University:** University of Illinois Chicago  
+**University:** University of Illinois Chicago
 **Course:** ECE 266 – Introduction to Embedded Systems  
 **Completed:** Fall 2026  
 **Project Type:** Collaborative Final Project
